@@ -7,7 +7,7 @@ A separate tool that lives here; it is independent of the MiniMod.
 
 ## Desktop app
 
-Run this from `converter/` with Python Tk, QEMU, and OpenSSH available.
+Run this from the repository root with Python Tk, QEMU, and OpenSSH available.
 
 ```bash
 uv run mpc2stems gui
@@ -25,11 +25,13 @@ the bundled GarageBand 10.4 template's tempo and starts with the metronome off.
 It embeds the per-pad WAVs. The firmware mix and optional mix-interaction stem
 stay in the output folder.
 
+![GarageBand project with one aligned audio region per pad](docs/screenshots/garageband-stems.png)
+
 ## Render with stock firmware 1.4
 
 With QEMU (`qemu-system-aarch64` and `qemu-img`) and OpenSSH on your path,
 pass the stock MPC Sample 1.4.0.8 macOS updater ZIP or extracted `.app`.
-Run from `converter/` with the `.xpj` and its sibling
+Run from the repository root with the `.xpj` and its sibling
 `<project>_[ProjectData]` folder in place.
 
 ```bash
@@ -46,7 +48,7 @@ hash. The converter starts and stops QEMU and creates a fresh disk overlay
 for each conversion. The workflow runs offline with QEMU and OpenSSH.
 
 To save a reusable boot kit from your existing cached 1.4.0.8 runtime, run
-`uv run mpc2stems runtime-kit`. Copy the kit alongside the converter to use
+`uv run mpc2stems runtime-kit`. Copy the kit into the repository root to use
 the updater on another machine with an empty cache. Boot-kit generation uses
 `qemu-img` and `qemu-io`, both shipped with QEMU.
 
