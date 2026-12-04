@@ -25,6 +25,8 @@ the bundled GarageBand 10.4 template's tempo and starts with the metronome off.
 It embeds the per-pad WAVs. The firmware mix and optional mix-interaction stem
 stay in the output folder.
 
+![MPC Sample Stem Converter desktop app with updater and project selected](docs/screenshots/converter-gui.png)
+
 ![GarageBand project with one aligned audio region per pad](docs/screenshots/garageband-stems.png)
 
 ## Render with stock firmware 1.4
